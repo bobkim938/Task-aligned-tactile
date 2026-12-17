@@ -72,7 +72,9 @@ Training seeds are matched across conditions
 
 ### Demo: one episode, five policies
 
-https://github.com/user-attachments/assets/417c3676-4b49-4aa4-988b-d41c8a54b00b
+<a href="https://github.com/user-attachments/assets/417c3676-4b49-4aa4-988b-d41c8a54b00b">
+  <img width="100%" alt="Adjustable wrench: the same evaluation episode under five policies" src="assets/demo.gif" />
+</a>
 
 *Adjustable wrench (thin / elongated), evaluation seed 2025, env 1, replayed under the five seed-4796 policies.
 Success over the object's 100 evaluation episodes.
