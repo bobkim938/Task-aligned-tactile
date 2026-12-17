@@ -73,11 +73,11 @@ Training seeds are matched across conditions
 ### Demo: one episode, five policies
 
 <p align="center">
-  <video src="assets/042_comparison.mp4" controls muted loop width="100%"></video>
+  <video src="https://github.com/user-attachments/assets/1f7b71dc-c1fe-41cf-a999-36bbd1885690" controls muted loop width="100%"></video>
 </p>
 
 *Adjustable wrench (thin / elongated), evaluation seed 2025, env 1, replayed under the five seed-4796 policies.
-Success over the object's 100 evaluation episodes:
+Success over the object's 100 evaluation episodes.
 The amber tag shows how far the occlusion model pulls the policy's observed object position onto the gripper.
 Simulation (ManiSkill3).*
 
@@ -150,6 +150,10 @@ python tactile_encoder/train_tactile_encoder.py \
         --output-dir runs/tactile_encoder_v2 \
         --epochs 30 \
         --batch-size 512 \
+
+https://github.com/user-attachments/assets/d0372758-6c64-49d5-ba94-660d3936550b
+
+
         --lr 1e-3 \
         --w-temporal 0.5
 # produces the hinge encoder; set --w-temporal 0 for the no-hinge ablation
