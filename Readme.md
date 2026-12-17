@@ -70,6 +70,17 @@ Policy success across **N** independent PPO training runs per condition, evaluat
 Training seeds are matched across conditions
 </details>
 
+### Demo: one episode, five policies
+
+<p align="center">
+  <video src="assets/042_comparison.mp4" controls muted loop width="100%"></video>
+</p>
+
+*Adjustable wrench (thin / elongated), evaluation seed 2025, env 1, replayed under the five seed-4796 policies.
+Success over the object's 100 evaluation episodes:
+The amber tag shows how far the occlusion model pulls the policy's observed object position onto the gripper.
+Simulation (ManiSkill3).*
+
 ### Where the gain concentrates
 Success by object category, mean $\pm$ SD across training runs (%):
 | Category | Oracle | Encoder (ours) | Raw Tactile | Raw Tactile Stack | Visual-only |
